@@ -51,6 +51,9 @@ python run_project.py
 
 A GitHub token is requested at runtime and is not stored in the repository.
 
+OR
+
+Run the notebook
 ## Note
 
 The graph is a one-mode projection of developers and repositories. Contributors from the same repository form dense groups, so the high clustering coefficient partly reflects the construction method. Link-prediction scores indicate structural proximity, not guaranteed future collaboration.
