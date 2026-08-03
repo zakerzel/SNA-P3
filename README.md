@@ -3,15 +3,15 @@
 Team: Gael, Joel and Josué  
 Course: Social Network Analysis
 
-## Project overview
+## Overview
 
-This project builds a collaboration network from public GitHub repositories related to data engineering, ETL and Apache Airflow.
+This project maps a collaboration network from public GitHub repositories related to data engineering, ETL and Apache Airflow.
 
-- **Nodes:** GitHub developers.
-- **Edges:** two developers are connected when they contributed to the same sampled repository.
-- **Edge weight:** number of sampled repositories shared by the pair.
+- **Nodes:** GitHub developers
+- **Edges:** developers who contributed to the same sampled repository
+- **Edge weight:** number of sampled repositories shared by a pair
 
-The analysis includes global network measures, centrality, Louvain community detection and link prediction.
+The analysis covers network characteristics, centrality, Louvain communities and link prediction.
 
 ## Main results
 
@@ -26,41 +26,31 @@ The analysis includes global network measures, centrality, Louvain community det
 
 The highest-ranked missing link was `marcosmarxm — mistercrunch`, with a combined score of `0.8746`.
 
-## Repository structure
+## Files
 
 ```text
 ├── Project3_GitHub_Collaboration.ipynb
 ├── project3.py
 ├── run_project.py
 ├── requirements.txt
-├── data/
-│   ├── repositories.csv
-│   ├── contributors.csv
-│   ├── nodes.csv
-│   ├── edges.csv
-│   └── github_collaboration_network.gexf
 └── outputs/
-    ├── figures/
     └── tables/
+        ├── network_summary.csv
+        └── link_predictions.csv
 ```
 
-## Run the project
+The `data/` folder, complete result tables and figures are generated automatically when the project is executed.
 
-Create and activate a virtual environment, then install the dependencies:
+## Run locally
 
 ```bash
 python -m venv .venv
 python -m pip install -r requirements.txt
-```
-
-Run the notebook or execute:
-
-```bash
 python run_project.py
 ```
 
 A GitHub token is requested at runtime and is not stored in the repository.
 
-## Notes
+## Note
 
-The network is a one-mode projection of developers and repositories. Contributors from the same repository form dense groups, so the high clustering coefficient partly reflects the network construction method. Link-prediction scores indicate structural proximity, not guaranteed future collaboration.
+The graph is a one-mode projection of developers and repositories. Contributors from the same repository form dense groups, so the high clustering coefficient partly reflects the construction method. Link-prediction scores indicate structural proximity, not guaranteed future collaboration.
