@@ -1,0 +1,14 @@
+metric,value
+nodes,191.0
+edges,1691.0
+density,0.09319371727748692
+average_degree,17.706806282722514
+connected_components,10.0
+largest_component_nodes,68.0
+largest_component_fraction,0.35602094240837695
+average_clustering,0.9769857490830697
+transitivity,0.9528797563669221
+average_shortest_path_lcc,2.179982440737489
+diameter_lcc,4.0
+communities,12.0
+modularity,0.8572496651143212
